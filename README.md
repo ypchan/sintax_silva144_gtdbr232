@@ -4,13 +4,13 @@
 
 Use **GTDB R232** to classify bacterial and archaeal SSUs with genome-derived taxonomy. Use **SILVA 144 NR99** for a broader reference that includes eukaryotes. The GTDB SINTAX FASTA and the aligned ARB database share the same 201,010 sequence IDs and selected lineages.
 
-> **Release status** — The build code is available. The v1.0.0 archives are pending upload and verification. The prebuilt download commands below will work once the assets appear on [GitHub Releases](https://github.com/ypchan/sintax_silva144_gtdbr232/releases). The source download and rebuild commands work independently of the release.
+**[Download v1.0.0](https://github.com/ypchan/sintax_silva144_gtdbr232/releases/tag/v1.0.0)** · [SHA256SUMS](https://github.com/ypchan/sintax_silva144_gtdbr232/releases/download/v1.0.0/SHA256SUMS) · [Download and verify from the command line](#download-prebuilt-references)
 
 | Archive | Extracted file | Records | Use |
 |---|---|---:|---|
-| `GTDB_R232_SINTAX.tar.gz` | `gtdb232_longest.sintax.fa` | 201,010 | VSEARCH SINTAX, domain to species |
-| `GTDB_R232_ARB.tar.gz` | `gtdbr232_10kcontig_arc900_bac1200.arb` | 201,010 | SINA alignment, nearest neighbours and LCA |
-| `SILVA_144_SINTAX.tar.gz` | `SILVA_144_SSURef_NR99.sintax.fa` | 905,628 | VSEARCH SINTAX, ranked names through genus where available |
+| [GTDB_R232_SINTAX.tar.gz](https://github.com/ypchan/sintax_silva144_gtdbr232/releases/download/v1.0.0/GTDB_R232_SINTAX.tar.gz) | `gtdb232_longest.sintax.fa` | 201,010 | VSEARCH SINTAX, domain to species |
+| [GTDB_R232_ARB.tar.gz](https://github.com/ypchan/sintax_silva144_gtdbr232/releases/download/v1.0.0/GTDB_R232_ARB.tar.gz) | `gtdbr232_10kcontig_arc900_bac1200.arb` | 201,010 | SINA alignment, nearest neighbours and LCA |
+| [SILVA_144_SINTAX.tar.gz](https://github.com/ypchan/sintax_silva144_gtdbr232/releases/download/v1.0.0/SILVA_144_SINTAX.tar.gz) | `SILVA_144_SSURef_NR99.sintax.fa` | 905,628 | VSEARCH SINTAX, ranked names through genus where available |
 
 These are independently prepared derivatives. The GTDB ARB uses the SILVA alignment coordinate system and GTDB labels. It contains only the selected GTDB records.
 
