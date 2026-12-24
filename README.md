@@ -1,6 +1,6 @@
 # SILVA 144 and GTDB R232 SSU reference databases
 
-[中文说明](README.zh-CN.md) · [Releases](https://github.com/ypchan/sintax_silva144_gtdbr232/releases) · [Classification](#classify-queries) · [Rebuild](#rebuild-from-the-original-releases) · [Data attribution](#attribution-and-reuse)
+[Releases](https://github.com/ypchan/sintax_silva144_gtdbr232/releases) · [Classification](#classify-queries) · [Rebuild](#rebuild-from-the-original-releases) · [Data attribution](#attribution-and-reuse)
 
 Use **GTDB R232** to classify bacterial and archaeal SSUs with genome-derived taxonomy. Use **SILVA 144 NR99** for a broader reference that includes eukaryotes. The GTDB SINTAX FASTA and the aligned ARB database share the same 201,010 sequence IDs and selected lineages.
 
